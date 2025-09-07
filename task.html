@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Assignment: Selectors, Types, and Priority (Bullet Points):</h1>
+    <ul>
+  <li><strong>What is a Selector?</strong><br>
+      A CSS selector is a pattern used to select and style HTML elements. It defines which elements the CSS rules apply to.
+  </li>
+
+  <li><strong>Types of Selectors:</strong>
+    <ul>
+      <li><strong>Universal Selector (*)</strong> – Targets all elements on the page. Example: <code>* { margin: 0; }</code></li>
+      <li><strong>Type Selector</strong> – Targets elements by tag name. Example: <code>p { color: red; }</code></li>
+      <li><strong>Class Selector (.classname)</strong> – Selects elements with a specific class. Example: <code>.box { padding: 10px; }</code></li>
+      <li><strong>ID Selector (#idname)</strong> – Selects a unique element by its ID. Example: <code>#header { background: gray; }</code></li>
+      <li><strong>Group Selector</strong> – Applies styles to multiple elements at once. Example: <code>h1, p { font-family: Arial; }</code></li>
+      <li><strong>Descendant Selector</strong> – Targets elements inside another element. Example: <code>div p { color: green; }</code></li>
+      <li><strong>Child Selector</strong> – Selects direct child elements only. Example: <code>ul > li { list-style: none; }</code></li>
+      <li><strong>Adjacent Sibling Selector</strong> – Selects the element immediately after another. Example: <code>h2 + p { font-weight: bold; }</code></li>
+      <li><strong>General Sibling Selector</strong> – Selects all siblings after a specified element. Example: <code>h2 ~ p { color: gray; }</code></li>
+      <li><strong>Attribute Selector</strong> – Selects elements by attribute value. Example: <code>input[type="text"] { border: 1px solid; }</code></li>
+      <li><strong>Pseudo-class Selector</strong> – Targets elements in a specific state. Example: <code>a:hover { color: orange; }</code></li>
+      <li><strong>Pseudo-element Selector</strong> – Styles part of an element. Example: <code>p::first-letter { font-size: 24px; }</code></li>
+    </ul>
+  </li>
+
+  <li><strong>Types of CSS Styling:</strong>
+    <ul>
+      <li><strong>Inline CSS</strong> – Written directly inside an HTML element. Highest priority. Example: <code>&lt;p style="color:red;"&gt;</code></li>
+      <li><strong>Internal CSS</strong> – Placed within a <code>&lt;style&gt;</code> tag inside the HTML document's head section.</li>
+      <li><strong>External CSS</strong> – Written in a separate .css file and linked using <code>&lt;link&gt;</code> tag. Most reusable.</li>
+    </ul>
+  </li>
+
+  <li><strong>Selector Priority (Specificity):</strong><br>
+      When multiple selectors target the same element, CSS applies the one with the highest specificity. Here's the order from lowest to highest:
+    <ul>
+      <li>Universal Selector (*)</li>
+      <li>Type Selector (e.g., p, h1)</li>
+      <li>Class, Attribute, and Pseudo-class Selectors (e.g., .class, [type="text"], :hover)</li>
+      <li>ID Selector (#id)</li>
+      <li>Inline CSS (style attribute)</li>
+      <li><code>!important</code> – Overrides all specificity rules</li>
+    </ul>
+  </li>
+
+  <li><strong>Example of Priority:</strong><br>
+      Given this HTML: <code>&lt;p id="para1" class="text" style="color: orange;"&gt;Text&lt;/p&gt;</code> and the CSS:
+    <pre><code>
+* { color: black; }
+p { color: green; }
+.text { color: blue; }
+#para1 { color: red; }
+    </code></pre>
+    The final color will be <strong>orange</strong> because inline CSS has the highest specificity.
+  </li>
+
+  <li><strong>Conclusion:</strong><br>
+      Understanding different types of CSS selectors, the ways to apply CSS, and the priority order helps to write clean, conflict-free styles in web development.
+  </li>
+</ul>
+
+</body>
+</html>

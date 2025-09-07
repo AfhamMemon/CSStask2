@@ -1,0 +1,64 @@
+/* Universal Selector - Apply to all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f9f9f9;
+    padding: 20px;
+    color: #333;
+}
+
+/* Heading Styling */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Unordered List Styling */
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* List Items Styling */
+li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Nested ul inside li */
+li ul {
+    margin-top: 10px;
+}
+
+/* Code Styling */
+code {
+    background-color: #eee;
+    padding: 2px 4px;
+    font-size: 0.95em;
+    border-radius: 4px;
+    color: #c0392b;
+}
+
+/* Pre tag for code blocks */
+pre {
+    background-color: #f0f0f0;
+    padding: 10px;
+    overflow-x: auto;
+    border-left: 3px solid #c0392b;
+}
+
+/* Strong tag for bold */
+strong {
+    color: #000;
+}
+
+/* Paragraph styling inside list items (if any) */
+li p {
+    margin-top: 5px;
+}
